@@ -13,5 +13,9 @@ All formats are supported!!! Keep in mind that the goal is to be able to tell th
 * Communication Effectiveness
 * Ability to tell a comprehensive story
 
+## Submissions
+
+
+
 
  
